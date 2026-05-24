@@ -1,0 +1,608 @@
+/* =========================
+   GLOBAL
+========================= */
+html{
+    scroll-behavior:smooth;
+}
+
+img{
+    max-width:100%;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+nav{
+    background:linear-gradient(90deg,#0f766e,#14b8a6);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:#fff;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.menu{
+    display:flex;
+    gap:20px;
+    align-items:center;
+}
+
+.menu a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.menu a i{
+    margin-right:6px;
+}
+
+.menu a:hover{
+    color:#ffe082;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero{
+    position:relative;
+    text-align:center;
+}
+
+.hero img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    filter:brightness(60%);
+}
+
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:#fff;
+}
+
+.hero-text h1{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.hero-text p{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.btn,
+.box button,
+.potensi-text button,
+.unduhan-card a{
+    display:inline-block;
+    background:#14b8a6;
+    color:#fff;
+    border:none;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:30px;
+    transition:.3s;
+    cursor:pointer;
+}
+
+.btn{
+    padding:14px 28px;
+    border-radius:50px;
+}
+
+.box button,
+.unduhan-card a{
+    padding:10px 20px;
+}
+
+.potensi-text button{
+    padding:12px 22px;
+}
+
+.btn:hover,
+.box button:hover,
+.potensi-text button:hover,
+.unduhan-card a:hover{
+    background:#0f766e;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* =========================
+   SECTION
+========================= */
+.section{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.section h2{
+    color:#0f766e;
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+/* =========================
+   GRID
+========================= */
+.fitur,
+.galeri,
+.potensi-container,
+.berita-container,
+.unduhan-container,
+.visi-misi-box{
+    display:grid;
+    gap:25px;
+    margin-top:30px;
+}
+
+.fitur{
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    padding:50px;
+}
+
+.galeri{
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+
+.potensi-container{
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+.berita-container{
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+}
+
+.unduhan-container{
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+
+.visi-misi-box{
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+    margin-top:40px;
+}
+
+/* =========================
+   CARD
+========================= */
+.box,
+.foto,
+.potensi-card,
+.berita-card,
+.unduhan-card,
+.visi,
+.misi{
+    background:#fff;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.box:hover,
+.foto:hover,
+.potensi-card:hover,
+.berita-card:hover,
+.unduhan-card:hover,
+.visi:hover,
+.misi:hover{
+    transform:translateY(-10px);
+}
+
+/* =========================
+   FITUR
+========================= */
+.box{
+    padding:30px;
+    text-align:center;
+}
+
+.box i,
+.unduhan-card i{
+    font-size:50px;
+    color:#14b8a6;
+    margin-bottom:15px;
+}
+
+.box h3,
+.unduhan-card h3{
+    margin-bottom:10px;
+}
+
+.box p,
+.unduhan-card p{
+    margin-bottom:20px;
+}
+
+/* =========================
+   BERITA
+========================= */
+.berita{
+    background:#fff;
+}
+
+.berita-link{
+    text-decoration:none;
+    color:#333;
+}
+
+.berita-card{
+    overflow:hidden;
+}
+
+.berita-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.berita-card h3{
+    padding:20px 20px 10px;
+    color:#0f766e;
+}
+
+.berita-card p{
+    padding:0 20px 20px;
+    line-height:1.6;
+}
+
+.berita-card span{
+    display:block;
+    padding:0 20px 20px;
+    color:#14b8a6;
+    font-weight:bold;
+}
+
+/* =========================
+   GALERI
+========================= */
+.foto{
+    overflow:hidden;
+}
+
+.foto img,
+.potensi-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.foto:hover img,
+.potensi-card:hover img{
+    transform:scale(1.05);
+}
+
+.foto p{
+    padding:15px;
+    font-weight:bold;
+    color:#0f766e;
+}
+
+/* =========================
+   POTENSI
+========================= */
+.potensi-card{
+    overflow:hidden;
+}
+
+.potensi-text{
+    padding:25px;
+    text-align:left;
+}
+
+.potensi-text h3{
+    color:#0f766e;
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.potensi-text p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+/* =========================
+   UNDUHAN
+========================= */
+.unduhan-card{
+    padding:30px;
+}
+
+.unduhan-card h3{
+    color:#0f766e;
+}
+
+/* =========================
+   VISI MISI
+========================= */
+.visi,
+.misi{
+    padding:30px;
+    text-align:left;
+}
+
+.visi h3,
+.misi h3{
+    color:#0f766e;
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.visi h3 i,
+.misi h3 i{
+    margin-right:10px;
+    color:#14b8a6;
+}
+
+.visi p{
+    line-height:1.8;
+}
+
+.misi ul{
+    padding-left:20px;
+}
+
+.misi li{
+    margin-bottom:12px;
+    line-height:1.7;
+}
+
+/* =========================
+   PETA
+========================= */
+.map-container{
+    width:100%;
+    margin-top:20px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.map-container iframe{
+    width:100%;
+    height:450px;
+    border:none;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer{
+    background:#0f172a;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media screen and (max-width:768px){
+
+    nav{
+        flex-direction:column;
+        padding:15px;
+    }
+
+    .logo{
+        margin-bottom:15px;
+        font-size:28px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
+
+    .menu a{
+        font-size:14px;
+        padding:8px 12px;
+    }
+
+    .hero img{
+        height:300px;
+    }
+
+    .hero-text{
+        width:90%;
+    }
+
+    .hero-text h1{
+        font-size:38px;
+    }
+
+    .hero-text p{
+        font-size:16px;
+    }
+
+    .btn{
+        padding:10px 20px;
+        font-size:14px;
+    }
+
+    .section{
+        padding:40px 20px;
+    }
+
+    .section h2{
+        font-size:30px;
+    }
+
+    .fitur,
+    .visi-misi-box,
+    .berita-container,
+    .potensi-container,
+    .galeri,
+    .unduhan-container{
+        grid-template-columns:1fr;
+    }
+
+    .data-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .data-box{
+        width:100%;
+        max-width:300px;
+    }
+
+    .map-container iframe{
+        height:300px;
+    }
+
+    footer{
+        font-size:14px;
+        padding:15px;
+    }
+}
+
+@media screen and (max-width:480px){
+
+    .hero-text h1{
+        font-size:28px;
+    }
+
+    .hero-text p{
+        font-size:14px;
+    }
+
+    .menu a{
+        font-size:12px;
+    }
+
+    .section h2{
+        font-size:24px;
+    }
+
+    .box,
+    .visi,
+    .misi,
+    .berita-card,
+    .potensi-card,
+    .unduhan-card{
+        padding:20px;
+    }
+}
+
+/* =========================
+   UNDUHAN FLAYER
+========================= */
+.unduhan{
+    padding:60px 20px;
+    background:#eef1f5;
+    text-align:center;
+}
+
+.unduhan h2{
+    font-size:45px;
+    color:#0f766e;
+    margin-bottom:40px;
+}
+
+.poster-container{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.poster-download{
+    background:#fff;
+    width:300px;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.poster-download:hover{
+    transform:translateY(-5px);
+}
+
+.poster-download img{
+    width:100%;
+    border-radius:15px;
+    margin-bottom:15px;
+    cursor:pointer;
+}
+
+.poster-download h3{
+    font-size:25px;
+    color:#0f766e;
+    margin-bottom:10px;
+}
+
+.poster-download p{
+    font-size:16px;
+    color:#555;
+    margin-bottom:20px;
+}
+
+.poster-download button{
+    background:#14b8a6;
+    color:#fff;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+.poster-download button:hover{
+    background:#0f766e;
+}
+
+@media(max-width:768px){
+
+    .unduhan h2{
+        font-size:35px;
+    }
+
+    .poster-container{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .poster-download{
+        width:100%;
+        max-width:350px;
+    }
+}
